@@ -15,4 +15,4 @@ The usage of this script isn't anything really special, it basically works like 
 
 ***
 
-![image](https://user-images.githubusercontent.com/48654552/102704056-0e191b80-4277-11eb-83d0-680d48251ad1.png)
+![image](https://user-images.githubusercontent.com/48654552/102719837-af908380-42f0-11eb-8f43-07cb97937f15.png)
