@@ -1,2 +1,11 @@
 # DarviLStuff
-### Welcome to the Wiki! At the right you have different pages for the usage of some of this scripts.
+### Welcome to the Wiki! This is the Index of the available pages:
+
+***
+
+## **Available Script Documentation pages:**
+* [**PBAR Documentation**](https://github.com/L89David/DarviLStuff/wiki/PBAR)
+
+
+## **General Documentation:**
+* [**Script usage instructions**](https://github.com/L89David/DarviLStuff/wiki/Using-the-scripts)
