@@ -13,7 +13,7 @@ Displays all the help related to the script.
 
 **Example:**
 
-![image](https://user-images.githubusercontent.com/48654552/104130551-9e77e700-5371-11eb-827b-f83259616c1c.png)
+![image](https://user-images.githubusercontent.com/48654552/104143576-5f24b700-53c0-11eb-9518-a57138a9e19c.png)
 
 
 
@@ -62,12 +62,23 @@ Here we are drawing a vertical bar (2), with the set of characters that supports
 
 
 
+## `/S`
+Shift the progress bar the number of characters specified. Using negative numbers will shift it to the left.
+
+**Example:**
+
+![image](https://user-images.githubusercontent.com/48654552/104143721-f4c04680-53c0-11eb-80b0-bbe0c4aad8c0.png)
+
+
+
 ## `/N`
 Do not display the percentage at the end of the progress bar.
 
 **Example:**
 
 ![image](https://user-images.githubusercontent.com/48654552/104129172-e136c080-536b-11eb-874e-d589be76fdd2.png)
+
+
 
 ## `/O`
 Overwrite content when displaying the bar, use this in scripts.
