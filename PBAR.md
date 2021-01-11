@@ -40,7 +40,7 @@ Quotes will be needed if our string uses spaces.
 
 
 ## `/Y`
-Select the draw mode of the progress bar. The first number indicates the style of the bar, (horizontal or vertical). The second number sets the set of characters to use for it. The last number specifies the size of the progress bar. Default values are '1-1-2'.
+Select the draw mode of the progress bar. The first number indicates the style of the bar, (horizontal or vertical). The second number sets the set of characters to use for it. The last number specifies the size of the progress bar. Default values are `1-1-2`.
 
 **Available styles:**
 1. Horizontal
@@ -63,7 +63,7 @@ Here we are drawing a vertical bar (2), with the set of characters that supports
 
 
 ## `/S`
-Shift the progress bar the number of characters specified. Using negative numbers will shift it to the left.
+Shift the progress bar the number of characters specified. Using negative numbers will shift it to the left. Default value is `1`.
 
 **Example:**
 
