@@ -1,7 +1,7 @@
 # PBAR
 PBAR is a batch script that can display formatted progress bars fast and easily. Currently supporting different styles, themes, and sizes.
 
-![pog_Trim](https://user-images.githubusercontent.com/48654552/104127329-d414d400-5361-11eb-86c3-5e1514e747bb.gif)
+![preview](https://user-images.githubusercontent.com/48654552/104537150-af4a8600-5619-11eb-9479-b43bd3ecb924.gif)
 
 In this preview, we can see the parameters that are being used with PBAR on every call. Note that we are also using the `/R` parameter (will be explained later) to specify how completed the bar is. We are incrementing the first value on every loop, so you can see it animated. (Progress bars shouldn't be used like this)
 
@@ -13,12 +13,12 @@ Displays all the help related to the script.
 
 **Example:**
 
-![image](https://user-images.githubusercontent.com/48654552/104143576-5f24b700-53c0-11eb-9518-a57138a9e19c.png)
+![image](https://user-images.githubusercontent.com/48654552/104537310-04869780-561a-11eb-9020-bc22517e678a.png)
 
 
 
 ## `/R`
-Select a range of two values separated by "-" to display in the progress bar.
+Select a range of two values separated by `-` to display in the progress bar.
 
 **Example:**
 
@@ -40,7 +40,7 @@ Quotes will be needed if our string uses spaces.
 
 
 ## `/Y`
-Select the draw mode of the progress bar. The first number indicates the style of the bar, (horizontal or vertical). The second number sets the set of characters to use for it. The last number specifies the size of the progress bar. Default values are `1-1-2`.
+Select the draw mode of the progress bar specified by three numbers separated by `-`. The first number indicates the style of the bar, (horizontal or vertical). The second number sets the set of characters to use for it. The last number specifies the size of the progress bar. Default values are `1-1-20`.
 
 **Available styles:**
 1. Horizontal
@@ -56,9 +56,9 @@ Note that you can add as many themes as you want by editing this part of the scr
 
 **Example:**
 
-![image](https://user-images.githubusercontent.com/48654552/104129095-6ff70d80-536b-11eb-919b-5363115789bf.png)
+![image](https://user-images.githubusercontent.com/48654552/104537507-60512080-561a-11eb-853f-06defa9f5f37.png)
 
-Here we are drawing a vertical bar (2), with the set of characters that supports this colors (5), and with a size of 20 segments. (2)
+Here we are drawing a vertical bar (2), with the set of characters that supports this colors (5), and with a size of 7 segments. (7)
 
 
 
