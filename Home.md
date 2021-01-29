@@ -5,6 +5,7 @@
 
 ## **Available Script Documentation pages:**
 * [**PBAR Documentation**](https://github.com/L89David/DarviLStuff/wiki/PBAR)
+* [**VIRINT Documentation**](https://github.com/L89David/DarviLStuff/wiki/VIRINT)
 
 
 ## **General Documentation:**
