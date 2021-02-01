@@ -4,7 +4,7 @@ Downloading a script is fairly easy, head over to it in the repo, and hold **ALT
 ![image](https://user-images.githubusercontent.com/48654552/102651718-4b918200-416d-11eb-847d-8c142bba5959.png)
 
 The download should start automatically. If you get a warning telling that the file is dangerous, make sure that you select **'Keep'**. (I swear, my scripts aren't dangerous lol).
-> **NOTE: Some files may have special characters inside. If you download them in this way, you will get errors when trying to execute the scripts due to encoding errors. For downloading them correctly, follow the first step, but just click on **'Raw'** (Instead of holding **ALT**), and copy all the content of the file (`CTRL + A` to select everything). Then, create a new file called `pbar.bat`, and paste everything inside. After that, it should work as intended.**
+> **NOTE: Some files may have special characters inside. If you download them in this way, you will get errors when trying to execute the scripts due to encoding errors. For downloading them correctly, follow the first step, but just click on **'Raw'** (Instead of holding **ALT**), and copy all the content of the file (`CTRL + A` to select everything). Then, create a text file with the name of the script, and paste everything inside. After that, it should work as intended.**
 
 ## Installing
 This scripts need to be called from an already open instance, so in order to do so, we need to open our **CLI** (CMD or PowerShell), and `CD` to the directory where the script is located, then, just running the name of it will execute it.
