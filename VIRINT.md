@@ -1,8 +1,15 @@
-<h1>VIRINT</h1>
+# VIRINT
 Virint is a script that allows the user to paint on a canvas on the Windows console with different colors.
 Supporting the ability to save and load your pixel arts.
 
 ![image](https://user-images.githubusercontent.com/48654552/108505311-75733c00-72b7-11eb-89ae-0a059ea99ea2.png)
+
+| Table of contents |
+| ----------------- |
+| [Usage](https://github.com/DarviL82/DarviLStuff/wiki/VIRINT#Usage) |
+| [CFG file](https://github.com/DarviL82/DarviLStuff/wiki/VIRINT#CFG-file) |
+| [Other Parameters](https://github.com/DarviL82/DarviLStuff/wiki/VIRINT#Other-Parameters) |
+
 
 <br>
 <br>
@@ -159,5 +166,103 @@ It is possible to fill the entire canvas with the current brush configuration (C
 <br>
 <br>
 
+## Saving a file (`V`)
+You can save all of your work by saving your current project. Press `V` to select the file path where the file will be saved. Relative and absolute paths are accepted.\
+![image](https://user-images.githubusercontent.com/48654552/110790630-8e955a00-8271-11eb-99ca-a3adc3fb9cd7.png)
 
-<h1 align="center">Work in Progress</h1>
+> **Note:** Pressing `ENTER` without specifying any filename, will save the project as `Untitled` in the current directory.
+
+> **Example:** Saving the file as `testing.vrnt` in Desktop:\
+> ![image](https://user-images.githubusercontent.com/48654552/110791468-88ec4400-8272-11eb-85d2-90fcd8265ea1.png)
+
+After pressing `ENTER`, the file will be compressed (without loosing any data). This operation might take some time depending on the file. **Do not close VIRINT while saving.**
+
+> **Note:** The file compressor can be disabled by using the `/NoCompression` parameter, or by modyfing the `vrnt.cfg` file. (This file will be covered later) Disabling it will make files substantially larger, and take longer to load.
+
+<br>
+<br>
+<br>
+
+***
+
+# CFG file
+For preventing the repetition of using parameters when launching the script, you can use a configuration file that VIRINT will read at startup, setting all your custom config automatically. If you would like to create the default `vrnt.cfg` file, use the `/NewCFG` parameter. After running it, the cfg file will be generated at the same directory where the script is located. This is how this file looks from inside:
+
+```php
+#VIRINT config file. Use '#' to comment out the values that you don't want to modify.
+
+#Select the default size of the canvas, horizontally and vertically. (20-128)
+	Canvas_X=32
+	Canvas_Y=24
+
+
+#Enable/Disable the file compression algorithm. Disabling it will make file saving much faster,
+#but files will be much bigger, and they will take more time to load. (0/1)
+	NoCompression=0
+
+
+#Enable/Disable the automatic window resizing. Enabling this option will make VIRINT use a
+#secundary console buffer to not clear the original one, but no automatic resizing will be done. (0/1)
+	NoMode=0
+
+
+#Check for updates silently automatically when running the script. (0/1)
+	CheckUpdates=0
+
+
+#Do not warn about old files being loaded. (0/1)
+	NoOldWarn=0
+```
+
+<br>
+<br>
+<br>
+
+***
+
+# Other Parameters
+### `/C`
+Compress the specified file with `/L`. This will apply the same compression like when a file is saved (with the file compressor enabled).
+> **Example:** Compress the file `"examples_virint\virint_logo.vrnt"`:\
+> ![image](https://user-images.githubusercontent.com/48654552/110794963-94416e80-8276-11eb-8f9b-d07648b0de48.png)
+
+<br>
+<br>
+<br>
+
+### `/NoMode`
+Stops resizing the window automatically. Enabling this option will make VIRINT use a secundary console buffer to not clear the original one, but no automatic resizing will be done. This can be useful if you don't want VIRINT to clear your console when running it. Note the difference between using `/NoMode` and not:
+
+| `NoMode` enabled | `NoMode` disabled |
+| ---------------- | ----------------- |
+| ![image](https://user-images.githubusercontent.com/48654552/110795989-c0a9ba80-8277-11eb-9a0d-a29a318b31d4.png) | ![image](https://user-images.githubusercontent.com/48654552/110796103-e20aa680-8277-11eb-93e6-ae84d14103b1.png)
+
+> In both cases, I did this:
+> 1. Run `dir`
+> 2. Run `virint /l examples_virint\peter_griffin.vrnt`
+> 3. Exit VIRINT
+
+<br>
+
+Since auto-resizing is not a thing while using `NoMode`, if the console is not big enough for displaying the canvas, an error like this will be displayed:
+
+![image](https://user-images.githubusercontent.com/48654552/110796885-c0f68580-8278-11eb-8e79-3de1a01867bf.png)
+
+VIRINT will wait the user to resize the window until it is big enough.
+
+<br>
+<br>
+<br>
+
+### `/NoOldWarm`
+Disables the warning that appears if the user tries to load a file edited in an older version of VIRINT.
+![image](https://user-images.githubusercontent.com/48654552/110797295-395d4680-8279-11eb-9c49-1648fe7fa1cb.png)
+
+<br>
+<br>
+<br>
+
+### `/CHKUP`
+Check if you are using the minimum necessary Windows build for ANSI escape codes and the newest versions of VIRINT. If it finds a newer version of it, it will ask for a folder to download VIRINT in. Pressing ENTER without entering a path will select the default option, which is the folder that contains the currently running script, overriding the old version.
+> **Example:**\
+> ![image](https://user-images.githubusercontent.com/48654552/110797692-a40e8200-8279-11eb-8a43-ed023f388130.png)
