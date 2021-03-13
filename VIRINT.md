@@ -139,7 +139,7 @@ A simple brush selector is provided to pick another character/characters to pain
 <br>
 
 ## Coordinate Selector (`F`)
-Sometimes the canvas is so big that you can't reach the other side of it by just pressing the movement continuously. Use the Coordinate Selector to select the coordinate to move directly.
+Sometimes the canvas is so big that you can't reach the other side of it by just pressing the movement keys continuously. Use the Coordinate Selector to select the coordinate to move directly.
 > **Note:** The value format must be as follows: `<posX>-<posY>`
 
 > **Example:** Moving to the center of my canvas, which is 64x32 pixels big:\
@@ -177,7 +177,7 @@ You can save all of your work by saving your current project. Press `V` to selec
 
 After pressing `ENTER`, the file will be compressed (without loosing any data). This operation might take some time depending on the file. **Do not close VIRINT while saving.**
 
-> **Note:** The file compressor can be disabled by using the `/NoCompression` parameter, or by modyfing the `vrnt.cfg` file. (This file will be covered later) Disabling it will make files substantially larger, and take longer to load.
+> **Note:** The file compressor can be disabled by using the `/NoCompression` parameter, or by modifying the `vrnt.cfg` file. (This file will be covered later) Disabling it will make files substantially larger, and take longer to load.
 
 <br>
 <br>
