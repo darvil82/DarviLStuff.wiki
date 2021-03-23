@@ -263,6 +263,6 @@ Disables the warning that appears if the user tries to load a file edited in an 
 <br>
 
 ### `/CHKUP`
-Check if you are using the minimum necessary Windows build for ANSI escape codes and the newest versions of VIRINT. If it finds a newer version of it, it will ask for a folder to download VIRINT in. Pressing ENTER without entering a path will select the default option, which is the folder that contains the currently running script, overriding the old version.
+Check if you are using the minimum necessary Windows build for ANSI escape codes and the newest versions of VIRINT. If it finds a newer version of it, it will ask for a folder to download VIRINT in. Pressing ENTER without entering a path will select the default option, which is the folder that contains the currently running script, overwriting the old version.
 > **Example:**\
 > ![image](https://user-images.githubusercontent.com/48654552/110797692-a40e8200-8279-11eb-8a43-ed023f388130.png)
