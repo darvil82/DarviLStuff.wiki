@@ -41,10 +41,22 @@ It is also possible to create a new canvas by using parameters. For creating a n
 <br>
 
 ## Loading a file
-When selecting a file to load, you can select any type of file, as long as it has been created by VIRINT. The path specified can be relative and absolute. If the file specified has been created in an older version, a warning will be displayed. (Resaving the file will remove the warning)
+When selecting a file to load, you can select any type of file, as long as it has been created by VIRINT.
 
 ### Using the menu
-![image](https://user-images.githubusercontent.com/48654552/108507433-9ab57980-72ba-11eb-9b58-645157b49dd1.png)
+By default, a file viewer will be displayed showing the contents of the current directory. You can move among the files by using `W` and `S` to move up and down respectively. Press `F` to open the selected file. If the file selected is a folder, VIRINT will open that folder. If the file that you want to load is located in another drive, press `R` to change to the desired drive.
+
+![image](https://user-images.githubusercontent.com/48654552/117545728-4c955400-b027-11eb-8b74-aa23518be7ca.png)
+
+If the file specified has been created in an older version, a warning will be displayed. (Resaving the file will remove the warning)
+
+> **Note:** Any file ending with `.vrnt` will be colored as blue. (This can be changed in the CFG file)
+
+> **Note:** If you prefer to just type the file path, you can disable this file selector by using the `/NoFileMgr` parameter, or by modifying the CFG file. The path specified can be relative and absolute.
+
+
+
+
 
 ### Using the parameters
 You can load any file by using the `/L` parameter followed by the filename.
@@ -212,6 +224,15 @@ For preventing the repetition of using parameters when launching the script, you
 
 #Do not warn about old files being loaded. (0/1)
 	NoOldWarn=0
+
+
+#Do not use the file viewer when searching for files. (0/1)
+	NoFileMgr=0
+
+
+#File extension definition. Currently only used to highlight the files with this extension in the
+#file viewer. (string)
+	file_extension=.vrnt
 ```
 
 <br>
