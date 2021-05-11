@@ -151,13 +151,15 @@ A simple brush selector is provided to pick another character/characters to pain
 <br>
 
 ## Coordinate Selector (`F`)
-Sometimes the canvas is so big that you can't reach the other side of it by just pressing the movement keys continuously. Use the Coordinate Selector to select the coordinate to move directly.
+Sometimes the canvas is so big that you can't reach the other side of it by just pressing the movement keys continuously. Use the Coordinate Selector to select the coordinate to move directly. 
 > **Note:** The value format must be as follows: `<posX>-<posY>`
 
 > **Example:** Moving to the center of my canvas, which is 64x32 pixels big:\
 > ![image](https://user-images.githubusercontent.com/48654552/108579652-3cbf7b00-7328-11eb-99d3-da51fe0ca5aa.png)
 
 > **Note:** Pressing ENTER without entering any value will move the cursor to position X1 and Y1.
+
+> **Note:** Use a value of 'E' to move the cursor to the limit of the canvas on the specified axis.
 
 <br>
 <br>
