@@ -4,6 +4,14 @@ Create custom prompt windows that may contain text, buttons, and inputs.
 
 ![image](https://user-images.githubusercontent.com/48654552/143162759-8b379c6b-e004-4e9a-9966-97f173616cc7.png)
 
+In order to use this script, add the next tag on your HTML document:
+```html
+<script src="https://darvil82.github.io/DarviLStuff/web/promptTest/prompt.js"></script>
+```
+
+Though, downloading the script is recommended since it includes JSDocs that may be helpful.
+
+
 
 ## Basic functions
 
