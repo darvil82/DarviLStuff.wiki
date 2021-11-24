@@ -64,11 +64,11 @@ In order to create a new prompt, create a new instance of `Prompt`.
 ### Prompt
  A prompt window that may have some properties like text and items
 ```js
-Prompt.constructor(title, body, ItemsArray=null, vertical=false)
+Prompt.constructor(title, body, itemsArray=null, vertical=false)
 ```
  * {string} title - The title of the prompt
  * {string} body - The body of the prompt
- * {Array} ItemsArray - An array of items to be displayed in the prompt
+ * {Array} itemsArray - An array of items to be displayed in the prompt
  * {boolean} vertical - Will the items be displayed vertically or horizontally?
 
 #### Methods
