@@ -9,7 +9,7 @@ In order to use this script, add the next tag on your HTML document:
 <script src="https://darvil82.github.io/DarviLStuff/web/promptTest/prompt.js"></script>
 ```
 
-Though, downloading the script is recommended since it includes JSDocs that may be helpful.
+Though, [downloading the script](https://github.com/DarviL82/DarviLStuff/blob/master/web/promptTest/prompt.js) is recommended since it includes JSDocs that may be helpful.
 
 
 
