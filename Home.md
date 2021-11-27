@@ -6,6 +6,7 @@
 ## **Available Script Documentation pages:**
 * [**PBAR Documentation**](https://github.com/L89David/DarviLStuff/wiki/PBAR)
 * [**VIRINT Documentation**](https://github.com/L89David/DarviLStuff/wiki/VIRINT)
+* [**prompt.js**](https://github.com/L89David/DarviLStuff/wiki/prompt.js)
 
 
 ## **General Documentation:**
