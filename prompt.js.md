@@ -18,8 +18,8 @@ Though, [downloading the script](https://github.com/DarviL82/DarviLStuff/blob/ma
 ### showAlert() function
 A prompt window that will display a message to the user. Similar to the `alert()` built-in.
 
-```js
-showAlert(title, body)
+```ts
+showAlert(title: string, body: string)
 ```
  * {string} title - The title of the prompt
  * {string} body - The body of the prompt
@@ -30,8 +30,8 @@ showAlert(title, body)
 ### showConfirm() function
 A prompt window that will ask the user to select Ok or Cancel. Similar to the `confirm()` built-in.
 
-```js
-showConfirm(title, body, okCallback, cancelCallback=null)
+```ts
+showConfirm(title: string, body: string, okCallback: () => void, cancelCallback?: () => void)
 ```
  * {string} title - The title of the prompt
  * {string} body - The body of the prompt
@@ -45,7 +45,7 @@ showConfirm(title, body, okCallback, cancelCallback=null)
 A prompt window that will ask the user to input a value. Similar to the `prompt()` built-in.
 
 ```js
-showPrompt(title, body, callback, defaultValue=null)
+showPrompt(title: string, body: string, callback: (value: string) => void, defaultValue?: string)
 ```
  * {string} title - The title of the prompt
  * {string} body - The body of the prompt
@@ -63,13 +63,13 @@ In order to create a new prompt, create a new instance of `Prompt`.
 
 ### Prompt
  A prompt window that may have some properties like text and items
-```js
-Prompt.constructor(title, body, itemsArray=null, vertical=false)
+```ts
+Prompt.constructor(title: string, body: string, itemsArray?: PromptItem[], isVertical?: boolean)
 ```
- * {string} title - The title of the prompt
- * {string} body - The body of the prompt
- * {Array} itemsArray - An array of items to be displayed in the prompt
- * {boolean} vertical - Will the items be displayed vertically or horizontally?
+ * title - The title of the prompt window
+ * body - The body of the prompt window
+ * itemsArray - The array of items to add to the prompt window
+ * isVertical - Whether the items should be displayed vertically or horizontally
 
 #### Methods
  * show() - Generate the prompt window with all the elements, and show it.
@@ -77,7 +77,7 @@ Prompt.constructor(title, body, itemsArray=null, vertical=false)
  * Prompt.hide() - Hides the prompt window
 
 #### Properties
- * isShown - Return the state of the window
+ * Prompt.isShown - Return the state of the window
 
 The array of items must contain Prompt Item objects, which are explained below.
 
@@ -86,14 +86,14 @@ The array of items must contain Prompt Item objects, which are explained below.
 ### PromptButton
 A prompt button that can be pressed by the user.
 When the user presses it, the callback supplied will be called.
-```js
-PromptButton.constructor(text, colorsArray, callback=null, width=null, closePromptOnPress=true)
+```ts
+PromptButton.constructor(text: string, colorsArray?: string[], callback?: () => void, width?: string, closePromptOnPress: boolean = true)
 ```
- * {string} text - The text to display on the button
- * {Array} colors - CSS colors to use for the gradient of the button background
- * {function} callback - The function to call when the button is pressed
- * {width} width - CSS width of the button
- * {boolean} closePromptOnPress - Will the prompt be closed when the button is pressed?
+ * text - The text to display on the button
+ * colors - CSS colors to use for the gradient of the button background
+ * callback - The function to call when the button is pressed
+ * width - CSS width of the button
+ * closePromptOnPress - Will the prompt be closed when the button is pressed?
 
 #### Methods
  * press() - Call the callback function and hide the prompt if the closePromptOnPress property is true
@@ -103,13 +103,13 @@ PromptButton.constructor(text, colorsArray, callback=null, width=null, closeProm
 ### PromptInput
 A prompt input that lets the user enter text.
 The value entered can be obtained through the `value` property.
-```js
-PromptInput.constructor(placeholder=null, defaultText=null, width=null, callback=null)
+```ts
+PromptInput.constructor(placeholder?: string, defaultText?: string, width?: string, callback?: (value: string))
 ```
- * {string} placeholder - The placeholder text to display in the input
- * {string} defaultText - The default text value inside the input
- * {string} width - CSS width of the input box
- * {function} callback - The function to call with the value when the Enter key is pressed
+ * placeholder - The placeholder text to display in the input
+ * defaultText - The default text value inside the input
+ * width - CSS width of the input box
+ * callback - The function to call with the value when the Enter key is pressed
 
 #### Properties
  * value - Return the value entered by the user
@@ -120,13 +120,13 @@ PromptInput.constructor(placeholder=null, defaultText=null, width=null, callback
 ### PromptOptionList
 A prompt input that lets the user select an option from a list of options.
 The value entered can be obtained through the `value` property, and the index it in the options array with the `index` property.
-```js
-PromptOptionList.constructor(optList, selectedIndex=null, width=null, callback=null)
+```ts
+PromptOptionList.constructor(optList: string[], selectedIndex?: number, width?: string, callback?: (value: string, index: number)
 ```
- * {Array} options - An array of options (strings) to display in the list
- * {string} selectedIndex - The index of the selected option by default. Default value is 0.
- * {string} width - CSS width of the input box
- * {function} callback - The function to call with the value and index when the value is changed
+ * options - An array of options (strings) to display in the list
+ * selectedIndex - The index of the selected option by default. Default value is 0.
+ * width - CSS width of the input box
+ * callback - The function to call with the value and index when the value is changed
 
 #### Properties
  * value - Return the value entered by the user
@@ -137,11 +137,11 @@ PromptOptionList.constructor(optList, selectedIndex=null, width=null, callback=n
 ### PromptSpacer
 A prompt spacer that basically just adds a little space between the prompt items.
 ```js
-PromptSpacer.constructor(width=null, shapeWidth=null, shapeColor=null)
+PromptSpacer.constructor(width?: string, shapeWidth?: string, shapeColor?: string)
 ```
- * {string} width - The CSS width of the spacer
- * {string} shapeWidth - The CSS width of the spacer shape
- * {string} shapeColor - The CSS color of the spacer shape
+ * width - The CSS width of the spacer
+ * shapeWidth - The CSS width of the spacer shape
+ * shapeColor - The CSS color of the spacer shape
 
 
 
